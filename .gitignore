@@ -1,0 +1,26 @@
+# Entornos y credenciales
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector stores / índices generados
+*.faiss
+*.index
+vector_store/
+chroma_db/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Documentos para organizar el proyecto
+docs/
+
